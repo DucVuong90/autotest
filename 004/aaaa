@@ -1,0 +1,7 @@
+dic = {'name':  'Duc' , 'age' : 35}
+print(dic)
+print(type(dic))
+
+
+name = "Duc" 
+print(f"Xin chào {name}, chúc bạn học automation thành công!")
