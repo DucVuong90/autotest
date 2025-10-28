@@ -1,0 +1,6 @@
+# Ignore virtual environments
+autotest/Scripts/
+autotest/Lib/
+__pycache__/
+*.pyc
+.env
